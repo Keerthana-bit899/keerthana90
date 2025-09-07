@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keerthana's personal technology and innovation website with animations.">
+  <title>Technology & Innovation | Keerthana</title>
+
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #1e1e1e;
+      color: white;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #333;
+      padding: 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #4CAF50;
+      text-transform: uppercase;
+      animation: slideInFromTop 1s ease-out;
+    }
+
+    /* Animation for Text */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideInFromTop {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    .intro, .innovations {
+      text-align: center;
+      margin-bottom: 50px;
+      opacity: 0;
+      animation: fadeIn 2s ease-in-out forwards;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #4CAF50;
+      margin-bottom: 20px;
+      animation: slideInFromLeft 1s ease-out;
+    }
+
+    @keyframes slideInFromLeft {
+      from {
+        transform: translateX(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    .innovation-card {
+      background-color: #3e3e3e;
+      border-radius: 8px;
+      margin: 20px;
+      padding: 20px;
+      display: inline-block;
+      width: 250px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      opacity: 0;
+      animation: fadeInUp 1.5s ease-in-out forwards;
+    }
+
+    .innovation-card:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .innovation-card h3 {
+      color: #4CAF50;
+      margin-bottom: 10px;
+    }
+
+    .innovation-card p {
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 1rem;
+      border-radius: 5px;
+      margin-top: 20px;
+      transition: background-color 0.3s ease;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      background-color: #333;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 50px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    footer p {
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Welcome to the Future of Technology & Innovation</h1>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <section class="intro">
+      <h2>Hi, I'm Keerthana</h2>
+      <p>Welcome to my personal website where I explore the groundbreaking technologies and innovations shaping the world. From Artificial Intelligence to Quantum Computing, I'm passionate about how technology is transforming industries and lives.</p>
+      <button id="showInspirationBtn">Get Inspired!</button>
+    </section>
+
+    <section class="innovations">
+      <h2>Innovations That Inspire Me</h2>
+
+      <div class="innovation-card">
+        <h3>Artificial Intelligence</h3>
+        <p>AI is revolutionizing industries by automating tasks and unlocking new opportunities for growth and innovation.</p>
+      </div>
+
+      <div class="innovation-card">
+        <h3>Blockchain Technology</h3>
+        <p>Blockchain offers a new way to secure and manage transactions, promoting transparency and trust across industries.</p>
+      </div>
+
+      <div class="innovation-card">
+        <h3>Space Exploration</h3>
+        <p>Space missions to Mars and beyond are opening up a new chapter in human exploration and technological achievement.</p>
+      </div>
+
+      <div class="innovation-card">
+        <h3>Quantum Computing</h3>
+        <p>Quantum computing promises to solve complex problems that traditional computers can't, paving the way for a new computing era.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Keerthana. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // When the "Get Inspired!" button is clicked, show an alert with an inspirational message
+    document.getElementById("showInspirationBtn").addEventListener("click", function() {
+      alert("Keep pushing the boundaries of innovation. The future is in your hands, Keerthana!");
+    });
+  </script>
+
+</body>
+</html>
